@@ -1,5 +1,14 @@
-# OCR Model Mirror
+# Hugging Face Hub Model Mirror
 
-Release assets for GLM-OCR and PaddleOCR-VL-1.5.
+Portable Hugging Face Hub cache archives published as GitHub release assets.
 
-This repo is used to host large model archives as GitHub release assets.
+- `zai-org/GLM-OCR`
+- `PaddlePaddle/PaddleOCR-VL-1.6`
+- `PaddlePaddle/PP-DocLayoutV3`
+- `google/timesfm-2.5-200m-pytorch`
+- `Prior-Labs/tabpfn_3`
+- `google/tabfm-1.0.0-pytorch`
+- `nvidia/NVIDIA-Nemotron-Parse-v1.2`
+- `numind/NuExtract3`
+
+Extract each archive into the same directory and set `HF_HUB_CACHE` to that directory to load the models from the restored cache.
