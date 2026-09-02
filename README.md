@@ -10,5 +10,6 @@ Portable Hugging Face Hub cache archives published as GitHub release assets.
 - `google/tabfm-1.0.0-pytorch`
 - `nvidia/NVIDIA-Nemotron-Parse-v1.2`
 - `numind/NuExtract3`
+- `LG-AI-Research/EXAONE-Tabular`
 
 Extract each archive into the same directory and set `HF_HUB_CACHE` to that directory to load the models from the restored cache.
